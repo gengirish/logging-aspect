@@ -1,0 +1,19 @@
+Project Validation Report
+=========================
+Date: Mon, Aug 11, 2025  4:39:35 PM
+Project: logging-aspect
+
+Maven Version:
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+Maven home: C:\Users\GirishHiremath\Downloads\apache-maven-3.9.9
+Java version: 21.0.6, vendor: Red Hat, Inc., runtime: C:\Program Files\RedHat\java-21-openjdk-21.0.6.0.7-1
+Default locale: en_IN, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+
+Java Version:
+openjdk version "21.0.6" 2025-01-21 LTS
+OpenJDK Runtime Environment (Red_Hat-21.0.6.0+7-1) (build 21.0.6+7-LTS)
+OpenJDK 64-Bit Server VM (Red_Hat-21.0.6.0+7-1) (build 21.0.6+7-LTS, mixed mode, sharing)
+
+Dependencies:
+
